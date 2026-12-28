@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "li_pointcnn_model.pth",
+      "run": "li_pointcnn",
+      "sha256": "f1b43afeea0244a051b8cd3fdb71ffd3f1bfdedb6b06b3a8d6f63cf0aef89147",
+      "mb": 17.8
+    }
+  ]
+}
