@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| PointCNN | `perception.observed_attribute` | supervised | from_scratch, S budget | pass | 0.877 | 2 / 2 |
+| PointCNN | `perception.observed_attribute` | supervised | from_scratch, S budget | pass | 0.877 | 5 / 5 |
 
 ## Method
 
@@ -30,8 +30,11 @@ Value: class-balanced accuracy over 4 classes (chance 0.25; minimum 0.35).
 |---|---|---|---|---|---|---|
 | 777 | `li_pointcnn` | 0.877 | 0.250 | 0.350 | 0.646 -> 0.414 | pass |
 | 778 | `li_pointcnn_s778` | 0.886 | 0.250 | 0.350 | 0.661 -> 0.416 | pass |
+| 779 | `li_pointcnn_s779` | 0.896 | 0.250 | 0.350 | 0.660 -> 0.415 | pass |
+| 780 | `li_pointcnn_s780` | 0.897 | 0.250 | 0.350 | 0.666 -> 0.414 | pass |
+| 781 | `li_pointcnn_s781` | 0.883 | 0.250 | 0.350 | 0.658 -> 0.412 | pass |
 
-All 2 finished seeds: mean 0.882, range 0.877 - 0.886 (failed runs included).
+All 5 finished seeds: mean 0.888, range 0.877 - 0.897 (failed runs included).
 
 ![training loss](curve.png)
 
